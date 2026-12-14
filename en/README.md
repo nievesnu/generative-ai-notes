@@ -1,6 +1,6 @@
 # Introduction to generative AI and agents (Microsoft Learn)
 
-> 🇪🇸 [Versión en español](../README.md)
+> 🇪🇸 [Versión en español](../README.md) · 📁 Part of my [portfolio](https://github.com/nievesnu/cybersecurity-portfolio)
 
 Notes on the Microsoft Learn module **"Introduction to generative AI and agents"** (Fundamentals of generative AI).
 
